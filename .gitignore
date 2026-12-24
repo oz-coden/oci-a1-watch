@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/config.env.example
+!/run.sh
+!/a1_watch.py
+!/tests/
+!/tests/test_watch.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/ci.yml
